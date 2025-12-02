@@ -1,0 +1,222 @@
+/* --------------------------------------
+   GLOBAL LAYOUT
+----------------------------------------- */
+.layout-container,
+.responsive-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.responsive-container {
+  width: 80%;
+  max-width: 550px;
+}
+
+@media (min-width: 768px) {
+  .responsive-container {
+    max-width: 1140px;
+  }
+}
+
+/* --------------------------------------
+   HEADER / FOOTER
+----------------------------------------- */
+.header-container,
+.footer-container {
+  width: 100%;
+  text-align: center;
+  background-color: #cbd5e1;
+  padding: 24px 0;
+}
+
+.header-text,
+.footer-text {
+  margin: 0;
+  font-family: "Roboto";
+  font-size: 32px;
+  font-weight: 600;
+  color: #475569;
+}
+
+@media (min-width: 768px) {
+  .header-text,
+  .footer-text {
+    font-size: 48px;
+  }
+}
+
+/* --------------------------------------
+   BODY LAYOUT
+----------------------------------------- */
+.body-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .body-container {
+    flex-direction: row;
+    justify-content: space-between;
+    height: 450px;
+  }
+}
+
+/* --------------------------------------
+   SIDE NAVBARS
+----------------------------------------- */
+.left-navbar,
+.right-navbar {
+  background-color: #e2e8f0;
+  padding: 32px;
+  color: #475569;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 30%;
+}
+
+@media (min-width: 768px) {
+  .left-navbar,
+  .right-navbar {
+    height: 100%;
+    width: 28%;
+    max-width: 260px;
+    align-items: flex-start;
+  }
+}
+
+/* --------------------------------------
+   BODY CONTENT
+----------------------------------------- */
+.content {
+  flex-grow: 1;
+  background-color: #f1f5f9;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* --------------------------------------
+   TEXT STYLES
+----------------------------------------- */
+.body-header-text {
+  font-family: "Roboto";
+  font-weight: 600;
+  color: #475569;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.content-text {
+  font-family: "Roboto";
+  color: #475569;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+/* --------------------------------------
+   LIST ITEMS
+----------------------------------------- */
+.list-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.item {
+  font-family: "Roboto";
+  font-size: 20px;
+  margin: 8px 0;
+}
+
+/* --------------------------------------
+   ADS
+----------------------------------------- */
+.ad-box-container {
+  display: flex;
+  gap: 12px;
+}
+
+@media (min-width: 768px) {
+  .ad-box-container {
+    flex-direction: column;
+    width: 100%;
+  }
+}
+
+.ad-box {
+  border: 1px solid #64748b;
+  padding: 16px;
+  width: 180px;
+  text-align: center;
+  font-family: "Roboto";
+  font-size: 20px;
+  color: #475569;
+  background: #fff;
+}
+
+@media (min-width: 768px) {
+  .ad-box {
+    width: 100%;
+    font-size: 24px;
+  }
+}
+
+/* --------------------------------------
+   CONFIGURATION CONTROLS
+----------------------------------------- */
+.configuration-controls-container {
+  background-color: #475569;
+  width: 100%;
+  padding: 32px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.responsive-controls-container {
+  width: 80%;
+  max-width: 550px;
+}
+
+@media (min-width: 768px) {
+  .responsive-controls-container {
+    max-width: 1140px;
+  }
+}
+
+.layout-heading {
+  font-family: "Roboto";
+  color: #fff;
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+@media (min-width: 768px) {
+  .layout-heading {
+    font-size: 48px;
+  }
+}
+
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.label-text {
+  color: white;
+  font-family: "Roboto";
+  font-size: 16px;
+  font-weight: 600;
+}
